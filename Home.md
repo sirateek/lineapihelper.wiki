@@ -5,6 +5,9 @@ This wiki will show you all of the commands in the LINE API Helper package and h
 **LINE API Helper** is an npm package helping you develop your chatbot using LINE Messaging API easier.
 This dependency will handle all of the request jobs for you. Moreover, This dependency will help you decode the request so you can get the data from that request easier.
 
+## Package Reference
+([Click here to go to the package reference page](https://github.com/sirateek/lineapihelper/wiki/Package-Reference))
+
 ## Example Code
 This is the example code using LINE API Helper hosted by Firebase Cloud Function
 ```
