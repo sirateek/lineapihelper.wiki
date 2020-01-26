@@ -1,5 +1,5 @@
 # Welcome to the lineapihelper wiki!
-This wiki will show you all of the commands in this package and how to use it!.
+This wiki will show you all of the commands in LINE API Helper package and how to use it!.
 
 ## What is LINE API Helper?
 **LINE API Helper** is an npm package helping you develop your chatbot using LINE Messaging API easier
