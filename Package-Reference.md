@@ -1,5 +1,7 @@
 # Package Reference
 This page will show you all of the commands in this dependency
+
+**For Dialogflow user:** You can use the same code to get the data from the request or send the messages to the user. The dependency will automatically detect if you are using Dialogflow or not and get the data from the correct location.
 ***
 ### .cat("Your channel access token") or .channelaccesstoken("Your channel access token")
 Use this command to tell LINE API Helper your _**channel access token**_.
