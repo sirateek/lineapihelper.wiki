@@ -1,4 +1,6 @@
 # Package Reference
+**(This reference support until v0.1.3)**
+
 This page will show you all of the commands in this dependency
 
 **For Dialogflow user:** You can use the same code to get the data from the request or send the messages to the user. The dependency will automatically detect if you are using Dialogflow or not and get the data from the correct location.
